@@ -1,0 +1,5 @@
+{
+    "enchantment.lava-marcher.lava_marcher": "Лавовый паломник",
+    "lava-marcher.lava_movement_efficiency": "Эффективность передвижения в лаве",
+    "gamerule.lava-marcher.magma_backpack_awareness": "Запрет на быстрое плавание в лаве с Магмовым Рюкзаком"
+}

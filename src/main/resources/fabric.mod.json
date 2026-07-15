@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "lava-marcher",
+	"version": "${version}",
+	"name": "Lava Marcher",
+	"description": "Swim in lava just like in water with this new enchantment",
+	"authors": [
+		"A1Asriel"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/lava-marcher",
+		"issues": "https://github.com/A1Asriel/lava-marcher/issues",
+		"sources": "https://github.com/A1Asriel/lava-marcher"
+	},
+	"license": "LGPL-3.0-only",
+	"icon": "assets/lava-marcher/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"one.asriel.lavamarcher.LavaMarcher"
+		],
+		"client": [
+			"one.asriel.lavamarcher.client.LavaMarcherClient"
+		],
+		"fabric-datagen": [
+			"one.asriel.lavamarcher.client.datagen.LavaMarcherDataGenerator"
+		]
+	},
+	"mixins": [
+		"lava-marcher.mixins.json",
+		{
+			"config": "lava-marcher.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"travelersbackpack": ">=11.2.7"
+	}
+}

@@ -1,0 +1,5 @@
+{
+    "enchantment.lava-marcher.lava_marcher": "Lava Marcher",
+    "lava-marcher.lava_movement_efficiency": "Lava Movement Efficiency",
+    "gamerule.lava-marcher.magma_backpack_awareness": "Forbid swimming in lava when wearing a Magma Cube Backpack"
+}

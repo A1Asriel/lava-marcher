@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "one.asriel.lavamarcher.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"LivingEntityMixin",
+		"EntityMixin",
+		"EntityAccessor",
+		"PlayerMixin",
+		"PlayerAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
