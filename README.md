@@ -1,6 +1,6 @@
 # Lava Marcher
 
-[![GitHub Download](https://img.shields.io/badge/Download-%23232925?style=for-the-badge&logo=github)](https://nightly.link/A1Asriel/lava-marcher/workflows/build/master/Artifacts.zip)
+[![Modrinth](https://img.shields.io/badge/Get%20on%20-%20Modrinth%20-%20%2300af5c?style=for-the-badge&logo=modrinth)](https://modrinth.com/mod/lava-marcher) [![GitHub Download](https://img.shields.io/badge/Download-%23232925?style=for-the-badge&logo=github)](https://github.com/A1Asriel/lava-marcher/releases/latest)
 
 Swim in lava just like in water with this enchantment.
 
